@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌌 I’m currently working on<br><br>Writing C# with Selenium and building an automation framework from scratch.<br><br>🤝 I’m looking to collaborate on<br><br>Projects related to C#, automation testing, or manual QA work.<br><br>👐 I’m looking for help with<br><br>Optimizing test framework design and integrating better reporting tools.<br><br>🌱 I’m currently learning<br><br>Advanced Selenium techniques, design patterns for test automation, and CI/CD workflows.<br><br>💬 Ask me about<br><br>C#, Selenium, automation best practices, or tips for keeping your tests stable.<br><br>⚡ Fun fact<br><br>I’ve got an eagle eye — nothing escapes my test cases. 🦅
+🌌 I’m currently working on<br>Writing C# with Selenium and building an automation framework from scratch.<br><br>🤝 I’m looking to collaborate on<br>Projects related to C#, automation testing, or manual QA work.<br><br>👐 I’m looking for help with<br>Optimizing test framework design and integrating better reporting tools.<br><br>🌱 I’m currently learning<br>Advanced Selenium techniques, design patterns for test automation, and CI/CD workflows.<br><br>💬 Ask me about<br>C#, Selenium, automation best practices, or tips for keeping your tests stable.<br><br>⚡ Fun fact<br>I’ve got an eagle eye — nothing escapes my test cases. 🦅
 
 
 ## 🌐 Socials:
